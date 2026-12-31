@@ -64,7 +64,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 </style>
 </head>
 <body>
-<div class="announcement promo-announcement" role="region" aria-label="Special promotion"><span class="promo-copy"><strong>70% OFF</strong><span class="promo-date">AUG 27TH</span></span><span class="promo-divider" aria-hidden="true"></span><span class="promo-free"><i class="fa-solid fa-gift" aria-hidden="true"></i> FREE ORDER</span></div>
+<div class="announcement promo-announcement" role="region" aria-label="Special promotion"><span class="promo-copy"><strong>60% OFF</strong><span class="promo-date">AUG 27TH</span></span><span class="promo-divider" aria-hidden="true"></span><span class="promo-free"><i class="fa-solid fa-gift" aria-hidden="true"></i> FREE ORDER</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
